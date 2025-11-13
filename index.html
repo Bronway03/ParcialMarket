@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StreetStyle by Juan Andrés</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>StreetStyle</h1>
+    <nav>
+      <button class="filter-btn" data-category="all">Todos</button>
+      <button class="filter-btn" data-category="Hoodies">Hoodies</button>
+      <button class="filter-btn" data-category="Gorras">Gorras</button>
+      <button class="filter-btn" data-category="Busos oversize">Busos oversize</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="productos" class="productos-container"></section>
+
+    <aside id="carrito">
+      <h2>🛒 Carrito</h2>
+      <ul id="carrito-lista"></ul>
+      <p id="total">Total: $0</p>
+      <div id="paypal-button-container" style="display:none;"></div>
+    </aside>
+  </main>
+
+  <footer>
+    <p>© 2025 StreetStyle by Juan Andrés</p>
+  </footer>
+
+  <script src="https://www.paypal.com/sdk/js?client-id=test&currency=COP"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+:root {
+  --negro-mate: #000000;
+  --gris-asfalto: #2E2E2E;
+  --blanco-puro: #FFFFFF;
+  --verde-lima: #A6FF00;
+  --naranja-electrico: #FF4300;
+  --gris-medio: #4A4A4A;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--gris-asfalto);
+  color: var(--blanco-puro);
+  margin: 0;
+}
+
+header {
+  background-color: var(--negro-mate);
+  color: var(--verde-lima);
+  text-align: center;
+  padding: 1rem;
+}
+
+nav {
+  margin-top: 1rem;
+}
+
+.filter-btn {
+  background: var(--naranja-electrico);
+  border: none;
+  color: var(--blanco-puro);
+  padding: 0.5rem 1rem;
+  margin: 0.2rem;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.filter-btn:hover {
+  background: var(--verde-lima);
+  color: var(--negro-mate);
+}
+
+main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 2rem;
+  gap: 2rem;
+}
+
+.productos-container {
+  flex: 3;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.producto {
+  background-color: var(--gris-medio);
+  border-radius: 10px;
+  padding: 1rem;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.producto:hover {
+  transform: scale(1.05);
+}
+
+.producto img {
+  width: 100%;
+  border-radius: 10px;
+  height: 220px;
+  object-fit: cover;
+}
+
+button.agregar {
+  background-color: var(--verde-lima);
+  border: none;
+  color: var(--negro-mate);
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 0.5rem;
+}
+
+#carrito {
+  flex: 1;
+  background-color: var(--negro-mate);
+  padding: 1rem;
+  border-radius: 10px;
+  min-width: 260px;
+  height: fit-content;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: var(--negro-mate);
+  color: var(--gris-asfalto);
+  font-size: 0.9rem;
+}
